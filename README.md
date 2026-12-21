@@ -11,10 +11,10 @@ ElarionArts creates logic games and puzzles for Android: intuitive mechanics, ca
 <table>
   <tr>
     <td width="110">
-      <a href="https://elarionarts.github.io/svetlyachki/"><img src="assets/svetlyachki.png" alt="Fireflies: Logic Puzzle" width="96"></a>
+      <a href="https://elarionarts.github.io/svetlyachki/"><img src="assets/svetlyachki.png" alt="Fireflies: Light Puzzle" width="96"></a>
     </td>
     <td>
-      <b><a href="https://elarionarts.github.io/svetlyachki/">Fireflies: Logic Puzzle</a></b><br>
+      <b><a href="https://elarionarts.github.io/svetlyachki/">Fireflies: Light Puzzle</a></b><br>
       Light up every firefly: 150 levels from 3×3 to 7×7.<br>
       <a href="https://play.google.com/store/apps/details?id=ru.elarionarts.svetlyachki">Google Play</a> · <a href="https://www.rustore.ru/catalog/app/ru.elarionarts.svetlyachki">RuStore</a>
     </td>
